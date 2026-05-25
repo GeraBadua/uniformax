@@ -1,0 +1,162 @@
+[
+  {
+    "id": "uni-001",
+    "nombre": "Polo Escolar Azul Marino",
+    "categoria": "Escolar",
+    "precio": 249.0,
+    "tallas": ["2", "4", "6", "8", "10", "12"],
+    "colores": ["Azul Marino", "Blanco"],
+    "descripcion": "Polo escolar de pique con refuerzos en hombros y cuello resistente.",
+    "imagen": "/images/polo-escolar-azul.png"
+  },
+  {
+    "id": "uni-002",
+    "nombre": "Pantalon Escolar Gris",
+    "categoria": "Escolar",
+    "precio": 329.0,
+    "tallas": ["4", "6", "8", "10", "12", "14"],
+    "colores": ["Gris", "Negro"],
+    "descripcion": "Pantalon escolar con ajuste en cintura y tela antiarrugas.",
+    "imagen": "/images/pantalon-escolar-gris.png"
+  },
+  {
+    "id": "uni-003",
+    "nombre": "Bata Escolar Blanca",
+    "categoria": "Escolar",
+    "precio": 289.0,
+    "tallas": ["6", "8", "10", "12", "14", "16"],
+    "colores": ["Blanco"],
+    "descripcion": "Bata escolar con bolsillos frontales y botones reforzados.",
+    "imagen": "/images/bata-escolar-blanca.png"
+  },
+  {
+    "id": "uni-004",
+    "nombre": "Filipina Medica Unisex",
+    "categoria": "Médico",
+    "precio": 379.0,
+    "tallas": ["XS", "S", "M", "L", "XL"],
+    "colores": ["Azul Cielo", "Blanco", "Verde"],
+    "descripcion": "Filipina de alta movilidad con tejido transpirable y costuras reforzadas.",
+    "imagen": "/images/filipina-medica-unisex.png"
+  },
+  {
+    "id": "uni-005",
+    "nombre": "Pantalon Medico Stretch",
+    "categoria": "Médico",
+    "precio": 399.0,
+    "tallas": ["XS", "S", "M", "L", "XL", "XXL"],
+    "colores": ["Azul Marino", "Negro"],
+    "descripcion": "Pantalon medico con cintura elastica y tela stretch.",
+    "imagen": "/images/pantalon-medico-stretch.png"
+  },
+  {
+    "id": "uni-006",
+    "nombre": "Bata Medica Clasica",
+    "categoria": "Médico",
+    "precio": 459.0,
+    "tallas": ["S", "M", "L", "XL"],
+    "colores": ["Blanco"],
+    "descripcion": "Bata medica clasica con corte recto y bolsillos amplios.",
+    "imagen": "/images/bata-medica-clasica.png"
+  },
+  {
+    "id": "uni-007",
+    "nombre": "Mandil Gourmet Negro",
+    "categoria": "Gourmet",
+    "precio": 299.0,
+    "tallas": ["Unitalla"],
+    "colores": ["Negro", "Gris"],
+    "descripcion": "Mandil de lona con hebillas metalicas y bolsillo frontal.",
+    "imagen": "/images/mandil-gourmet-negro.png"
+  },
+  {
+    "id": "uni-008",
+    "nombre": "Filipina Chef Blanca",
+    "categoria": "Gourmet",
+    "precio": 389.0,
+    "tallas": ["S", "M", "L", "XL"],
+    "colores": ["Blanco"],
+    "descripcion": "Filipina de chef con botones ocultos y tela resistente a manchas.",
+    "imagen": "/images/filipina-chef-blanca.png"
+  },
+  {
+    "id": "uni-009",
+    "nombre": "Gorro Chef Tradicional",
+    "categoria": "Gourmet",
+    "precio": 149.0,
+    "tallas": ["Unitalla"],
+    "colores": ["Blanco", "Negro"],
+    "descripcion": "Gorro de chef con ajuste posterior y tejido transpirable.",
+    "imagen": "/images/gorro-chef-tradicional.png"
+  },
+  {
+    "id": "uni-010",
+    "nombre": "Chaleco Industrial Gris",
+    "categoria": "Laboral",
+    "precio": 429.0,
+    "tallas": ["S", "M", "L", "XL", "XXL"],
+    "colores": ["Gris", "Naranja"],
+    "descripcion": "Chaleco con alta visibilidad y bolsillos multiproposito.",
+    "imagen": "/images/chaleco-industrial-gris.png"
+  },
+  {
+    "id": "uni-011",
+    "nombre": "Overol Laboral Azul",
+    "categoria": "Laboral",
+    "precio": 549.0,
+    "tallas": ["S", "M", "L", "XL"],
+    "colores": ["Azul Rey", "Negro"],
+    "descripcion": "Overol de trabajo con cierres reforzados y rodillas preformadas.",
+    "imagen": "/images/overol-laboral-azul.png"
+  },
+  {
+    "id": "uni-012",
+    "nombre": "Camisa Laboral Oxford",
+    "categoria": "Laboral",
+    "precio": 359.0,
+    "tallas": ["S", "M", "L", "XL", "XXL"],
+    "colores": ["Blanco", "Azul Cielo"],
+    "descripcion": "Camisa oxford de uso diario con acabado facil planchado.",
+    "imagen": "/images/camisa-laboral-oxford.png"
+  },
+  {
+    "id": "uni-013",
+    "nombre": "Playera Basica Uniforme",
+    "categoria": "Playeras",
+    "precio": 189.0,
+    "tallas": ["S", "M", "L", "XL"],
+    "colores": ["Blanco", "Negro", "Gris"],
+    "descripcion": "Playera de algodon peinado ideal para bordado o serigrafia.",
+    "imagen": "/images/playera-basica-uniforme.png"
+  },
+  {
+    "id": "uni-014",
+    "nombre": "Playera Deportiva Dry",
+    "categoria": "Playeras",
+    "precio": 219.0,
+    "tallas": ["S", "M", "L", "XL"],
+    "colores": ["Azul", "Rojo", "Negro"],
+    "descripcion": "Playera deportiva de secado rapido con corte atletico.",
+    "imagen": "/images/playera-deportiva-dry.png"
+  },
+  {
+    "id": "uni-015",
+    "nombre": "Sudadera Uniforme Gris",
+    "categoria": "Sudaderas",
+    "precio": 469.0,
+    "tallas": ["S", "M", "L", "XL"],
+    "colores": ["Gris", "Negro"],
+    "descripcion": "Sudadera con felpa interior y capucha ajustable.",
+    "imagen": "/images/sudadera-uniforme-gris.png"
+  },
+  {
+    "id": "uni-016",
+    "nombre": "Sudadera Escolar Azul",
+    "categoria": "Sudaderas",
+    "precio": 489.0,
+    "tallas": ["6", "8", "10", "12", "14"],
+    "colores": ["Azul Marino", "Gris"],
+    "descripcion": "Sudadera escolar con punos acanalados y tela resistente.",
+    "imagen": "/images/sudadera-escolar-azul.png"
+  }
+]
